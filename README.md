@@ -31,7 +31,7 @@
 ### Setup
 ```bash
 # Clone & Install
-git clone https://github.com/Archit9tyagi/FinSpark.git
+git clone https://github.com/AdityaDogra19/Finspark.git
 cd FinSpark
 
 # Install all dependencies
@@ -125,4 +125,4 @@ Built for hackathon demonstration. MIT License.
 
 ## 👤 Author
 
-**Archit Tyagi** — [@Archit9tyagi](https://github.com/Archit9tyagi)
+**Aditya Dogra** — [@AdityaDogra19](https://github.com/AdityaDogra19)
